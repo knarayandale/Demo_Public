@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Star Blaster 3D</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Game Canvas -->
+  <canvas id="gameCanvas"></canvas>
+
+  <!-- HUD (shown while playing) -->
+  <div id="hud" class="hidden">
+    <div id="hud-left">
+      <span class="hud-label">SCORE</span>
+      <span id="score-value">0</span>
+    </div>
+    <div id="hud-center">
+      <span class="hud-label">LEVEL</span>
+      <span id="level-value">1</span>
+    </div>
+    <div id="hud-right">
+      <span class="hud-label">LIVES</span>
+      <span id="lives-value">❤️❤️❤️</span>
+    </div>
+  </div>
+
+  <!-- Main Menu -->
+  <div id="menu-screen" class="overlay">
+    <div class="menu-box">
+      <h1 class="game-title">STAR<br/><span class="accent">BLASTER</span><span class="dim"> 3D</span></h1>
+      <p class="subtitle">Navigate the void. Destroy all threats.</p>
+      <button id="btn-start" class="btn-primary">▶  PLAY</button>
+      <div class="controls-hint">
+        <p>⬅ ➡ ⬆ ⬇ &nbsp;or&nbsp; WASD — Move</p>
+        <p>SPACE — Shoot &nbsp;|&nbsp; ESC — Pause</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pause Screen -->
+  <div id="pause-screen" class="overlay hidden">
+    <div class="menu-box">
+      <h2 class="accent">PAUSED</h2>
+      <button id="btn-resume" class="btn-primary">▶  RESUME</button>
+      <button id="btn-quit" class="btn-secondary">↩  QUIT TO MENU</button>
+    </div>
+  </div>
+
+  <!-- Game Over Screen -->
+  <div id="gameover-screen" class="overlay hidden">
+    <div class="menu-box">
+      <h2 class="danger">GAME OVER</h2>
+      <p class="final-score-label">FINAL SCORE</p>
+      <p id="final-score" class="final-score">0</p>
+      <p id="final-level" class="final-level">Reached Level 1</p>
+      <button id="btn-restart" class="btn-primary">↺  PLAY AGAIN</button>
+      <button id="btn-menu" class="btn-secondary">⌂  MAIN MENU</button>
+    </div>
+  </div>
+
+  <!-- Level Up Banner -->
+  <div id="level-banner" class="hidden">
+    <span id="level-banner-text">LEVEL 2</span>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
